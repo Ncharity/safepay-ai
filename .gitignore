@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.db*
+.env*
+node_modules/
+dist/
+data/*
+!data/zambia.json
+*.joblib
+*.log
+.local/
+pytest-cache-files-*/
+frontend/public/ocr/
+.ruff_cache/
+/safepay-ai.zip

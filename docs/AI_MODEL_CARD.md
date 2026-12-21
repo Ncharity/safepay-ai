@@ -1,0 +1,6 @@
+# Model card · SMS-2
+Intended user: a person reviewing an English message before acting. Not for enforcement, account scoring, automated payment decisions or forensic attribution.
+
+The deployed [pipeline](../backend/train.py) concatenates sublinear TF-IDF word unigrams/bigrams and within-word character 3–5 grams (minimum document frequency 2 for characters). Class-balanced logistic regression, regularisation alpha 0.25. A spam score ≥0.5 contributes a warning; it is neither calibrated for fraud nor displayed as a probability. The [policy](../backend/classifier.py) assigns categories by indicator precedence, not a learned multiclass prediction. Combinations like a prize with an upfront fee can yield high risk independently. Without indicators, weak vocabulary coverage, a secret mention without clear context or a score above 0.28 trigger abstention. Cutoffs are heuristic.
+
+[Data and rights](DATASET_DOCUMENTATION.md) · [Detailed results](MODEL_EVALUATION.md). Test recall 92.47% on UCI spam versus 50% on eight fictional local threats. Old spam, different dialects, obfuscation, negation and noisy OCR can mislead the system. Low apparent risk is not approval. Re-evaluate by language, channel and campaign on independently sourced local data before wider use. Feedback is not a verified label.

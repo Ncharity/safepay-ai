@@ -1,0 +1,98 @@
+[
+  {
+    "case": 1,
+    "expected": 1,
+    "risk": "High risk",
+    "category": "Account impersonation"
+  },
+  {
+    "case": 2,
+    "expected": 1,
+    "risk": "High risk",
+    "category": "Possible phishing"
+  },
+  {
+    "case": 3,
+    "expected": 1,
+    "risk": "High risk",
+    "category": "Prize notification"
+  },
+  {
+    "case": 4,
+    "expected": 1,
+    "risk": "High risk",
+    "category": "Reversal request"
+  },
+  {
+    "case": 5,
+    "expected": 1,
+    "risk": "High risk",
+    "category": "Investment promotion"
+  },
+  {
+    "case": 6,
+    "expected": 1,
+    "risk": "High risk",
+    "category": "Job-related scam"
+  },
+  {
+    "case": 7,
+    "expected": 1,
+    "risk": "Moderate risk",
+    "category": "Possible impersonation"
+  },
+  {
+    "case": 8,
+    "expected": 1,
+    "risk": "High risk",
+    "category": "Account impersonation"
+  },
+  {
+    "case": 9,
+    "expected": 0,
+    "risk": "Low apparent risk",
+    "category": "Potentially legitimate"
+  },
+  {
+    "case": 10,
+    "expected": 0,
+    "risk": "Low apparent risk",
+    "category": "Potentially legitimate"
+  },
+  {
+    "case": 11,
+    "expected": 0,
+    "risk": "Moderate risk",
+    "category": "Payment request"
+  },
+  {
+    "case": 12,
+    "expected": 0,
+    "risk": "Low apparent risk",
+    "category": "Potentially legitimate"
+  },
+  {
+    "case": 13,
+    "expected": 0,
+    "risk": "Moderate risk",
+    "category": "Payment request"
+  },
+  {
+    "case": 14,
+    "expected": 0,
+    "risk": "Low apparent risk",
+    "category": "Potentially legitimate"
+  },
+  {
+    "case": 15,
+    "expected": 0,
+    "risk": "Low apparent risk",
+    "category": "Potentially legitimate"
+  },
+  {
+    "case": 16,
+    "expected": 0,
+    "risk": "Moderate risk",
+    "category": "Possible spam"
+  }
+]
