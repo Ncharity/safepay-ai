@@ -517,7 +517,7 @@ function App() {
         {error && <div role="alert">{error}</div>}
       </main>
       <footer className="wrap">
-        <span>SafePay AI · Independent educational tool</span>
+        <span>SafePay AI v1.0.0 · Independent educational prototype</span>
         <a href="#about">About the AI</a>
         <a href="#privacy">Privacy & limitations</a>
       </footer>

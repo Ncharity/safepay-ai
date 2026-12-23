@@ -14,3 +14,11 @@ pytest-cache-files-*/
 frontend/public/ocr/
 .ruff_cache/
 /safepay-ai.zip
+*.onnx
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.traineddata*
+*.zip

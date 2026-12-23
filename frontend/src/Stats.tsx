@@ -17,7 +17,7 @@ export default function Stats({ rows }: { rows: Result[] }) {
   };
   return (
     <>
-      <h3>{rows.length} saved analyses</h3>
+      <h3>{rows.length} saved {rows.length === 1 ? "analysis" : "analyses"}</h3>
       {Object.entries(series).map(([title, values]) => {
         const data = counts(values);
         return (

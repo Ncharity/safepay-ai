@@ -9,3 +9,9 @@ The UCI-only model missed seven of eight fictional threats. Added 28 independent
 Built the FastAPI text route and React checker and exercised a prize example before adding constrained local generation. Tesseract runs in the browser so there is no screenshot retention path on the server. The first Vitest fork pool and Uvicorn reload process encountered Windows sandbox restrictions; a threaded test pool and single-process server worked. The tokenizer major version changed its API, so the optional MiniLM comparison pins a compatible release. MiniLM improved held-out spam recall at the cost of more false positives.
 
 Verified rendered ZICTA dashboard and device-security content in Edge. Ran training, policy audit, 7 backend tests, 4 frontend tests, production build and browser checks including local Qwen and OCR. Saved desktop/mobile/results screenshots. Repository publication not verified.
+
+## 23 December 2026 · Version 1.0.0
+
+Reviewed the release tree, separated the original task instructions from the public scope document and checked the dataset citation against UCI. Reinstalled dependencies in an isolated copy, reproduced the sparse reports and triage audit, and reran the optional MiniLM comparison. All four JSON reports matched their recorded values. The default classifier, thresholds, safety checks and local-only AI design are unchanged.
+
+Updated the API version and prototype notice. Corrected the analytics label for one saved result. Ran all 11 automated tests and a production-build browser check with a temporary Edge profile. Captured six screens using only fictional content. The local Qwen summary appeared and the English screenshot fixture was correctly transcribed. The Git history scan found no detected secrets. No claims about field accuracy or user outcomes follow from these checks.

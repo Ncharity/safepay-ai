@@ -16,3 +16,7 @@ On 8 fictional threats and 8 ordinary messages the original UCI-only hybrid miss
 The app adds a separate triage policy. On first inspection a new-line impersonation story (case 7) got low apparent risk. A changed-contact warning now raises it to moderate. The final [policy audit](triage.json) shows 7 high and 1 moderate among suspicious cases, and 3 moderate and 5 low among ordinary cases. A receipt, a legitimate lunch request and a code notice illustrate false alarms. **These cases informed the rules**; do not use this as an estimate of deployed accuracy. No local-language, OCR-noise or user-outcome benchmark exists.
 
 Machine-readable reports: [initial](proxy.json), [augmented](metrics.json), [MiniLM](transformer.json). [Reproduction commands](TESTING.md).
+
+## Release verification · 23 December 2026
+
+For v1.0.0, the training and audit commands reproduced the recorded counts and metrics in all three core reports. The separate CPU MiniLM rerun also matched its report. These reruns use the same data and split seed, not a new test population. SMS-2 is the internal training iteration used in application version 1.0.0.

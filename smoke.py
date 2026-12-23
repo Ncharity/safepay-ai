@@ -5,8 +5,10 @@ from playwright.sync_api import expect, sync_playwright
 with sync_playwright() as pw:
     browser = pw.chromium.launch(channel="msedge", headless=True)
     page = browser.new_page(viewport={"width": 1400, "height": 980})
-    page.on("pageerror", lambda error: print("page error", error))
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto("http://127.0.0.1:8100/", wait_until="networkidle")
+    page.evaluate("document.fonts.ready")
     page.screenshot(path="docs/checker.png", full_page=True)
     page.set_viewport_size({"width": 390, "height": 844})
     page.screenshot(path="docs/mobile.png", full_page=True)
@@ -21,6 +23,10 @@ with sync_playwright() as pw:
     expect(page.get_by_text("Saved", exact=True)).to_be_visible()
     page.get_by_text("Analytics", exact=True).click()
     expect(page.locator(".recharts-surface").first).to_be_visible()
+    expect(page.get_by_text("Feedback", exact=True)).to_be_visible()
+    page.emulate_media(reduced_motion="reduce")
+    page.wait_for_timeout(1800)  # Let Recharts finish its entrance transition.
+    page.screenshot(path="docs/analytics.png", full_page=True)
     page.get_by_text("History", exact=True).click()
     page.get_by_label("Delete saved result").click()
     expect(page.get_by_text("No saved results yet")).to_be_visible()
@@ -40,4 +46,9 @@ with sync_playwright() as pw:
         re.compile("send your PIN", re.IGNORECASE), timeout=25000
     )
     print("OCR review:", page.locator("textarea").input_value())
+    page.screenshot(path="docs/screenshot-review.png", full_page=True)
+    page.get_by_text("Awareness centre", exact=True).click()
+    expect(page.get_by_text("Spot social engineering")).to_be_visible()
+    page.screenshot(path="docs/awareness.png", full_page=True)
+    assert not errors, errors
     browser.close()

@@ -41,7 +41,11 @@ engine = create_engine(
     ),
 )
 Base.metadata.create_all(engine)
-app = FastAPI(title="SafePay AI")
+app = FastAPI(
+    title="SafePay AI",
+    version="1.0.0",
+    description="Independent educational AI prototype, not a validated financial fraud detection service.",
+)
 
 
 @app.middleware("http")

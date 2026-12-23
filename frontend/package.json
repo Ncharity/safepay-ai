@@ -1,14 +1,13 @@
 {
   "name": "safepay-ai",
   "version": "1.0.0",
-  "description": "",
+  "private": true,
+  "description": "SafePay AI educational mobile money scam checker",
   "scripts": {
     "test": "vitest run --pool=threads",
     "dev": "vite",
     "build": "tsc --noEmit && vite build"
   },
-  "keywords": [],
-  "author": "",
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.2",
     "@tesseract.js-data/eng": "^1.0.0",
