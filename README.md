@@ -104,6 +104,14 @@ Open [the checker](http://127.0.0.1:8100/) or [the API reference](http://127.0.0
 
 Screenshots stay in the browser. The UI masks digits, common links and emails before sending text to the app server, but redaction is incomplete. The local LLM receives only server-generated labels and reviewed text. Saved summaries contain the date, category, risk, signs and optional feedback, not the submitted message. A browser cookie controls access; delete entries before clearing cookies. Anyone sharing that browser profile may see the summaries. Feedback does not retrain the model.
 
+## Future improvements
+
+These are research priorities, **not features of v1.0.0**:
+
+- Evaluate the checker on consented, de-identified Zambian messages with independently reviewed labels. Keep related campaigns together so the same scam does not appear in both training and testing.
+- Measure missed scams and false alarms separately for English, local languages and mixed-language messages before claiming broader language support.
+- Test screenshot extraction on low-resolution images and check whether users understand the difference between **low apparent risk** and a verified payment.
+
 ## Verification and documentation
 
 Run `python -m pytest -q` in the activated environment and `npm --prefix frontend test`. See [testing](docs/TESTING.md) for the browser check and optional transformer benchmark.
